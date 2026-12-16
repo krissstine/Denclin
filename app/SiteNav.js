@@ -9,7 +9,7 @@ export default function SiteNav() {
     <nav className="site-nav" aria-label="Main">
       <Link href="/" className="brand">Dental Clinic</Link>
       <div className="links">
-        <Link href="/">Book</Link>
+        <Link href="/book">Book</Link>
         <Link href="/track">Track</Link>
         <Link href="/contact">Contact</Link>
         <Link href="/inquiry">My inquiry</Link>
