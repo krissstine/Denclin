@@ -1,0 +1,10 @@
+
+node_modules/
+.next/
+*.bak
+*.bak2
+.env*
+.git-old/
+api/config/db.php
+hash.php
+test.php
